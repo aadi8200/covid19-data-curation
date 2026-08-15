@@ -1,0 +1,14 @@
+metric,value
+raw_rows_total,247
+raw_columns_total,67
+aggregate_rows_separated,13
+country_rows_retained,234
+country_rows_after_kosovo_fix,235
+fully_empty_columns_dropped,15
+fully_empty_column_names,"reproduction_rate, total_tests, new_tests, total_tests_per_thousand, new_tests_per_thousand, new_tests_smoothed, new_tests_smoothed_per_thousand, positive_rate, tests_per_case, tests_units, stringency_index, excess_mortality_cumulative_absolute, excess_mortality_cumulative, excess_mortality, excess_mortality_cumulative_per_million"
+rows_flagged_suspected_non_reporting,3
+completeness_core_case_death_pct,99.08
+completeness_vaccination_pct,2.84
+completeness_socioeconomic_pct,82.13
+final_curated_country_rows,235
+final_curated_columns,54
